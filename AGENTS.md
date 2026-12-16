@@ -1,0 +1,2 @@
+# Agent boundaries
+Agora.Charity is a standalone campaign platform. No direct provider connection, private wallet keys or custody. Payment operations via independent approved clients and server-side opaque references. Maintain sandbox labeling, no personal data, real payment or production financial operation without recorded approval. Public repository: no secrets or KYB records.
